@@ -1,4 +1,4 @@
 .env
 venv
-rag_engine copy.py
+rag_enginecopy
 rag.ipynb
