@@ -1,0 +1,10 @@
+langchain==0.0.279
+streamlit==1.26.0
+unstructured
+unstructured[pdf]
+chromadb
+tiktoken
+langchain-google-genai
+google-generativeai
+python-dotenv
+pypdf
